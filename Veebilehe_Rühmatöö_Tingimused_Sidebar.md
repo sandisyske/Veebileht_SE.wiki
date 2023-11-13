@@ -1,6 +1,6 @@
 Leheküljed
 
-[Home]()
+[Home](https://github.com/sandisyske/Veebileht_SE/wiki)
 ### [Veebilehe ülesehitus](https://github.com/sandisyske/Veebileht_SE/wiki/Veebilehe-%C3%BClesehitus)
     - [Pealeht](https://github.com/sandisyske/Veebileht_SE/wiki/Pealehe-t%C3%A4psem-%C3%BClesehitus)
     - [Alamleht 1](https://github.com/sandisyske/Veebileht_SE/wiki/Alamleht-1)
