@@ -1,4 +1,4 @@
-# Pealehe täpsem ülesehitus
+
 > [!NOTE]
 > Vastutav Siim
 
