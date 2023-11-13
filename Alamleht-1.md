@@ -1,4 +1,5 @@
-# Alamleht 1 - ChatGPT
+> [!NOTE]
+> Vastutav Sandra
 ```
 Märkida ka allikad mida kasutasid
 ```
