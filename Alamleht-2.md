@@ -20,5 +20,5 @@ Kasutamine:
 Juhised selle kohta, kuidas kasutajad saavad Bard AI-ga suhelda või seda oma projektides kasutada.
 Kasutusjuhendid ja näited.
 ```
-Märkida ka allikad mida kasutasid
+Märkida ka allikad mida kasutasid: https://shorturl.at/jlqI5 ; https://shorturl.at/mtwFI
 ```
