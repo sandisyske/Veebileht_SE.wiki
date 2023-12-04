@@ -1,5 +1,5 @@
 
-**Selle veebilehe eesmärk on tutvustada Artificial Intelligence'i või lühidalt AI. Tutvustatakse erinevai AI kasutusvõimalusi ning täpsemalt viit erinevat tehinintellekti tehnoloogiat ja nende rakendusvõimalusi.**
+**Selle veebilehe eesmärk on tutvustada tehisintellekti (Artificial Intelligence) või lühidalt AI. Tutvustatakse erinevai AI kasutusvõimalusi ning täpsemalt viit erinevat tehinintellekti tehnoloogiat ja nende rakendusvõimalusi.**
 
 Kes on tiimiliikmed?
 * Mona Eliise Mumm
