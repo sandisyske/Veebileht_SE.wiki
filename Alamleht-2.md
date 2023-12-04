@@ -1,7 +1,4 @@
 
-> [!NOTE]
-> Vastutav Mona
-***
 #  Alamleht 2: Tehisintellekti rakendused tudengitele
 
 Siin on ülevaade lehe struktuurist ja sisust, mis keskendub sellele, kuidas tudengid saavad tehisintellekti rakendada erinevates valdkondades. Allpool on esitatud üksikasjalik ülevaade erinevatest sektsioonidest ja nende funktsioonidest.
