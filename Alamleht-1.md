@@ -1,6 +1,4 @@
-> [!NOTE]
-> Vastutav Sandra
-***
+
 # Alamlehe 1: Viis tehnoloogiat
 
 See Githubi Wiki leht annab ülevaate veebilehe ülesehitusest ja sisust, aidates mõista, milliseid tehisintellekti tehnoloogiaid see käsitleb. Veebilehe loomisel on kasutatud HTML-i, CSS-i ja JavaScripti, ning allpool on esitatud üksikasjalik ülevaade erinevatest sektsioonidest ja nende funktsioonidest.
