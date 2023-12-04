@@ -1,5 +1,5 @@
 Mida veebileht tutvustab või mis on selle lehe eesmärk?
-**Selle veebilehe eesmärk on tutvustada Artificial Intelligence'i või lühidalt AI. Tutvustatakse erinevai AI kasutusvõimalusi ning täpsemalt kirjeldatakse mis on Open AI ja Bard AI.**
+**Selle veebilehe eesmärk on tutvustada Artificial Intelligence'i või lühidalt AI. Tutvustatakse erinevai AI kasutusvõimalusi ning täpsemalt viit erinevat tehinintellekti tehnoloogiat ja nende rakendusvõimalusi.**
 
 Kes on tiimiliikmed?
 * Mona Eliise Mumm
