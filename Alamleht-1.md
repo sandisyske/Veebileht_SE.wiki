@@ -17,19 +17,19 @@ Lehekülje ülaosas on navigatsiooniriba, mis sisaldab linke pealehele ja erinev
 ## Viis Tehisintellekti Tehnoloogiat
 
 * Tehisintellekt
- - Kirjeldab tehisintellekti mõistet ja selle rakendusi erinevates valdkondades. 
+ > Kirjeldab tehisintellekti mõistet ja selle rakendusi erinevates valdkondades. 
 
 * Masinõpe
- - Tutvustab masinõppe kontseptsiooni, selle rakendusi ja olulisust.
+ > Tutvustab masinõppe kontseptsiooni, selle rakendusi ja olulisust.
 
 * Süvaõpe
-- Kirjeldab süvaõppe rolli masinõppes ja selle potentsiaali erinevates rakendustes. Selgitab süvaõppe võimet ennustavate süsteemide loomiseks.
+> Kirjeldab süvaõppe rolli masinõppes ja selle potentsiaali erinevates rakendustes. Selgitab süvaõppe võimet ennustavate süsteemide loomiseks.
 
 * NLP (Loomulik Keeletöötlus)
 - Tutvustab loomuliku keeletöötluse mõistet ja selle kasutusvaldkondi. Selgitab erinevaid NLP ülesandeid ja nende rakendusi.
 
 * Arvuti Vaatepilt, Nägemine
-- Kirjeldab arvutinägemise valdkonda, selgitades, kuidas arvutid suudavad visuaalset maailma tõlgendada. Toob välja arvutinägemise kasutusvaldkonnad.
+> Kirjeldab arvutinägemise valdkonda, selgitades, kuidas arvutid suudavad visuaalset maailma tõlgendada. Toob välja arvutinägemise kasutusvaldkonnad.
 
 ***
 
