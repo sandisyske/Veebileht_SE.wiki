@@ -32,9 +32,9 @@ Lehekülje ülaosas on navigatsiooniriba, mis sisaldab linke pealehele ja erinev
 > Rakenduste esitlemiseks kasutatakse pilte ja animatsioone, mis võimaldavad kasutaja rohkem lugeda AI kasutuses meditsiinis, ettevõtetes ja tootmises.
 
 
-### Muud tehnilised andmed
+### Muu tehniline pool
 * Kasutatakse Google Fonts'i fonte.
 * FontAwesome skript lisab lehele ikoonid.
 * Kasutatakse välist JavaScripti faili veebileht.js navigatsiooni toimimiseks.
-* See Githubi Wiki leht on mõeldud juhendina veebilehe struktuuri mõistmiseks ja sellele lisandunud tehnoloogiate tutvustamiseks. Lisateavet lehe funktsionaalsuste kohta leiate vastavatest HTML, CSS ja JavaScript failidest.
 ***
+See Githubi Wiki leht on mõeldud juhendina veebilehe struktuuri mõistmiseks ja sellele lisandunud tehnoloogiate tutvustamiseks. Lisateavet lehe funktsionaalsuste kohta leiate vastavatest HTML, CSS ja JavaScript failidest.
