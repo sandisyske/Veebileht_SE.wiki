@@ -1,9 +1,9 @@
 
 > [!NOTE]
-> Vastutav Siim
+> Veebileht on hõlbustatud ka mobiiltelefoni vaates
 
 ***
-# Pealehekülg: Ülesehitus ja Sisu
+# Pealehekülg: Tehisintellekti kirjeldus
 
 Siin on ülevaade lehe struktuurist ja sisust, aidates mõista, milliseid teemasid ja informatsiooni see pakub. Leht on loodud HTML-i, CSS-i ja JavaScripti abil, ning allpool on esitatud üksikasjalik ülevaade erinevatest sektsioonidest ja nende funktsioonidest.
 
