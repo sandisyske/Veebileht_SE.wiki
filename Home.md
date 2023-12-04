@@ -1,7 +1,7 @@
 
 **Selle veebilehe eesmärk on tutvustada tehisintellekti (Artificial Intelligence) või lühidalt AI. Tutvustatakse erinevai AI kasutusvõimalusi ning täpsemalt viit erinevat tehinintellekti tehnoloogiat ja nende rakendusvõimalusi.**
 
-Kes on tiimiliikmed?
+Kes on meeskonna öthLo ehk Kassib tiimiliikmed?
 * Mona Eliise Mumm
 * Siim Muutra
 * Sandra Erik
